@@ -1,0 +1,15 @@
+{
+  "name": "jefersonhernandez",
+  "owner": { "name": "Jeferson Hernandez", "url": "https://github.com/JefersonHernandez" },
+  "metadata": { "description": "Mobile release tooling for Claude." },
+  "plugins": [
+    {
+      "name": "app-store-preflight",
+      "source": "./",
+      "description": "Pre-submission compliance audit for App Store and Google Play before you upload a build.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["app-store", "google-play", "expo", "react-native", "compliance"]
+    }
+  ]
+}

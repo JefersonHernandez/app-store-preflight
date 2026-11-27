@@ -1,0 +1,1 @@
+{ "build": { "production": { "ios": { "image": "macos-sonoma-14.6-xcode-16.1" }, "env": { "EXPO_PUBLIC_STRIPE_SECRET": "x" } } } }

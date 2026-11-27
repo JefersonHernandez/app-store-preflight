@@ -1,0 +1,10 @@
+{
+  "name": "app-store-preflight",
+  "version": "0.1.0",
+  "description": "Pre-submission compliance audit for App Store and Google Play (Expo, React Native, native iOS/Android, Flutter): static scan, severity-ordered fix plan, manual checklist and rejection playbook.",
+  "author": { "name": "Jeferson Hernandez", "url": "https://github.com/JefersonHernandez" },
+  "homepage": "https://github.com/JefersonHernandez/app-store-preflight",
+  "repository": "https://github.com/JefersonHernandez/app-store-preflight",
+  "license": "MIT",
+  "keywords": ["app-store", "google-play", "app-review", "compliance", "expo", "react-native", "flutter", "ios", "android", "privacy"]
+}

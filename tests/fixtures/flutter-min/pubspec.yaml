@@ -1,0 +1,9 @@
+name: flutter_min
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.0
+  google_sign_in: ^6.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

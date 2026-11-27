@@ -1,0 +1,4 @@
+{ "expo": { "name": "Fitmewise Beta", "slug": "fmw",
+  "ios": { "bundleIdentifier": "com.example.fmw", "infoPlist": { "NSLocationWhenInUseUsageDescription": "Location needed" } },
+  "android": { "package": "com.example.fmw", "permissions": ["READ_CONTACTS", "android.permission.READ_MEDIA_IMAGES", "RECEIVE_SMS"] },
+  "plugins": [ ["expo-location", { "isIosBackgroundLocationEnabled": true, "isAndroidBackgroundLocationEnabled": true }], "expo-camera" ] } }

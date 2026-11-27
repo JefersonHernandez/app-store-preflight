@@ -1,0 +1,12 @@
+android {
+    defaultConfig { targetSdkVersion rootProject.ext.targetSdkVersion }
+    signingConfigs { debug { storeFile file('debug.keystore') } }
+    buildTypes {
+        debug { signingConfig signingConfigs.debug }
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+    }
+}
+dependencies { implementation "com.android.billingclient:billing:6.2.1" }
